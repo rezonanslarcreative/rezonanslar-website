@@ -21,6 +21,7 @@
   };
   let filter='all';
   let destroy=()=>{};
+  let shortsNews=[];
   const create=(tag, cls, text)=>{
     const el=document.createElement(tag);
     if(cls) el.className=cls;
@@ -69,7 +70,7 @@
   function render(){
     destroy();
     const lang=document.documentElement.lang==='en'?'en':'tr';
-    const items=[...(window.REZONANSLAR_NEWS||[])].filter(x=>filter==='all'||x.type===filter);
+    const items=[...shortsNews,...(window.REZONANSLAR_NEWS||[])].filter(x=>filter==='all'||x.type===filter);
     // Preserve source order; do not assign artificial dates to new releases.
     feed.replaceChildren();
     empty.hidden=items.length!==0;
@@ -204,4 +205,33 @@
   });
   document.querySelectorAll('[data-lang]').forEach(btn=>btn.addEventListener('click',render));
   render();
+  import('./shorts-publications.js?v=20261128').then(module => {
+    return module.loadPublicShorts(new URL('./', document.baseURI));
+  }).then(publications => {
+    const dateInIstanbul = new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'Europe/Istanbul', year: 'numeric', month: '2-digit', day: '2-digit'
+    });
+    const alreadyCovered = new Set((window.REZONANSLAR_NEWS || []).flatMap(item => {
+      const existing = /^https?:\/\/(?:www\.)?youtube\.com\/shorts\/([A-Za-z0-9_-]{11})(?:[?#]|$)/i.exec(item.url);
+      return existing ? [existing[1]] : [];
+    }));
+    shortsNews = publications.filter(({ id }) => !alreadyCovered.has(id))
+      .map(({ id, slug, artist, title, publishedAt }) => {
+        const parts = Object.fromEntries(dateInIstanbul.formatToParts(new Date(publishedAt))
+          .map(({type, value}) => [type, value]));
+        return {
+          type: 'social',
+          status: 'live',
+          date: `${parts.year}-${parts.month}-${parts.day}`,
+          title: {tr: `${artist} – ${title}`, en: `${artist} – ${title}`},
+          description: {
+            tr: 'Şarkının kısa videosu sanatçı sayfasında.',
+            en: 'Watch the short music video on the artist page.'
+          },
+          url: `artists/${slug}/#short-${id}`,
+          link: {tr: 'Shorts’u izle', en: 'Watch the Short'}
+        };
+      });
+    if (shortsNews.length) render();
+  }).catch(() => {});
 })();
