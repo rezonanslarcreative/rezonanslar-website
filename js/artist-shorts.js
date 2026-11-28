@@ -5,16 +5,29 @@
   const slug = section.dataset.artistShorts;
   const grid = section.querySelector('.shorts-grid');
   const status = section.querySelector('[role="status"]');
-  fetch('../../data/youtube-shorts.json').then(r => {
+  const base = new URL('../../', document.baseURI);
+  const channelData = fetch(new URL('data/youtube-shorts.json', base)).then(r => {
     if (!r.ok) throw new Error('Unavailable');
     return r.json();
-  }).then(data => {
-    const videos = data[slug]?.videos || [];
+  }).catch(() => ({}));
+  const recentPublications = import('./shorts-publications.js?v=20261128')
+    .then(module => module.loadPublicShorts(base)).catch(() => []);
+  Promise.all([channelData, recentPublications]).then(([data, publications]) => {
+    const candidates = [...publications.filter(entry => entry.slug === slug), ...(data[slug]?.videos || [])];
+    const unique = new Map();
+    for (const video of candidates) {
+      if (video && /^[A-Za-z0-9_-]{11}$/.test(video.id) && !unique.has(video.id)) {
+        unique.set(video.id, video);
+      }
+    }
+    const videos = [...unique.values()];
     if (!videos.length) throw new Error('Empty');
-    for (const video of videos) {
-      if (!/^[A-Za-z0-9_-]{11}$/.test(video.id)) continue;
+
+    let active;
+    for (const [index, video] of videos.entries()) {
       const card = document.createElement('article');
       card.className = 'shorts-card';
+      card.id = 'short-' + video.id;
       const player = document.createElement('div');
       player.className = 'shorts-player';
       const button = document.createElement('button');
@@ -28,14 +41,23 @@
       label.textContent = '▶';
       button.append(image, label);
       button.addEventListener('click', () => {
-        grid.querySelectorAll('iframe').forEach(frame => frame.replaceWith(frame._poster));
+        if (active) active.frame.replaceWith(active.poster);
         const frame = document.createElement('iframe');
-        frame.src = 'https://www.youtube-nocookie.com/embed/' + video.id + '?autoplay=1&playsinline=1';
-        frame.title = video.title;
+        const embed = new URL('https://www.youtube-nocookie.com/embed/' + video.id);
+        embed.searchParams.set('autoplay', '1');
+        embed.searchParams.set('playsinline', '1');
+        const following = [...videos.slice(index + 1), ...videos.slice(0, index)];
+        if (following.length) {
+          embed.searchParams.set('playlist', following.map(item => item.id).join(','));
+          embed.searchParams.set('loop', '1');
+        }
+        frame.src = embed.href;
+        frame.title = document.documentElement.lang === 'en'
+          ? 'Artist Shorts — ' + video.title : 'Sanatçı Shorts — ' + video.title;
         frame.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
         frame.allowFullscreen = true;
         frame.referrerPolicy = 'strict-origin-when-cross-origin';
-        frame._poster = button;
+        active = { frame, poster: button };
         button.replaceWith(frame);
         frame.focus();
       });
@@ -49,6 +71,8 @@
       card.append(player, title, link); grid.append(card);
     }
     status.hidden = true;
+    const anchor = /^#short-([A-Za-z0-9_-]{11})$/.exec(location.hash);
+    if (anchor) document.getElementById('short-' + anchor[1])?.scrollIntoView();
   }).catch(() => {
     status.dataset.en = 'Videos are currently unavailable here. Visit the YouTube channel below.';
     status.dataset.tr = 'Videolar şu anda burada gösterilemiyor. Aşağıdaki YouTube kanalından izleyebilirsiniz.';
