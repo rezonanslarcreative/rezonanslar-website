@@ -184,7 +184,7 @@
     viewport.addEventListener('pointerdown',onDown);viewport.addEventListener('pointermove',onMove);
     viewport.addEventListener('pointerup',onUp);viewport.addEventListener('pointercancel',onUp);
     window.addEventListener('resize',onResize);
-    requestAnimationFrame(()=>{measure(true);rafId=requestAnimationFrame(tick);});
+    rafId=requestAnimationFrame(()=>{measure(true);rafId=requestAnimationFrame(tick);});
     destroy=()=>{
       cancelAnimationFrame(rafId);window.removeEventListener('resize',onResize);
       prev.removeEventListener('click',onLeft);next.removeEventListener('click',onRight);
