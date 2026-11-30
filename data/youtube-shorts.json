@@ -1,7 +1,7 @@
 {
   "aras-demir": {
     "channel": "https://www.youtube.com/@arasdemirrezonanslar",
-    "updatedAt": "2026-11-29T15:35:15.322137+00:00",
+    "updatedAt": "2026-11-30T19:14:30.179396+00:00",
     "videos": [
       {
         "id": "85hBZU2DkYg",
@@ -11,8 +11,12 @@
   },
   "aurelia-nox": {
     "channel": "https://www.youtube.com/@aurelianoxrezonanslar",
-    "updatedAt": "2026-11-29T15:35:15.585490+00:00",
+    "updatedAt": "2026-11-30T19:14:30.424019+00:00",
     "videos": [
+      {
+        "id": "sP63xRjmHig",
+        "title": "Aurelia Nox – Là où dort la lune"
+      },
       {
         "id": "fuid1BBLyrY",
         "title": "Aurelia Nox – La Cathédrale des Âmes 🕯️🎶"
@@ -39,8 +43,16 @@
   },
   "hazan": {
     "channel": "https://www.youtube.com/@hazanrezonanslar",
-    "updatedAt": "2026-11-29T15:35:16.437640+00:00",
+    "updatedAt": "2026-11-30T19:14:31.292506+00:00",
     "videos": [
+      {
+        "id": "9mm_eOxAfmE",
+        "title": "Hazan – İçimdeki Telaş"
+      },
+      {
+        "id": "xBTKEOisW_4",
+        "title": "Hazan – Derin Hisler"
+      },
       {
         "id": "WBQj5ErcQ5k",
         "title": "Hazan – Günahı Bana Sevabı Sana 🌙🎶"
@@ -56,16 +68,12 @@
       {
         "id": "WCu1lWy5d9c",
         "title": "Günahı Bana Sevabı Sana — Hazan"
-      },
-      {
-        "id": "y9e8MzsES24",
-        "title": "Sabret Ey Yâr! — Hazan"
       }
     ]
   },
   "layla-rezonans": {
     "channel": "https://www.youtube.com/@laylarezonans",
-    "updatedAt": "2026-11-29T15:35:16.725121+00:00",
+    "updatedAt": "2026-11-30T19:14:31.549320+00:00",
     "videos": [
       {
         "id": "veSpvDbX4HY",
@@ -79,7 +87,7 @@
   },
   "lucian-cross": {
     "channel": "https://www.youtube.com/@luciancrossrezonanslar",
-    "updatedAt": "2026-11-29T15:35:16.949295+00:00",
+    "updatedAt": "2026-11-30T19:14:31.812342+00:00",
     "videos": [
       {
         "id": "sJY55OepAuA",
@@ -89,7 +97,7 @@
   },
   "mahir-koz": {
     "channel": "https://www.youtube.com/@mahirkozrezonanslar",
-    "updatedAt": "2026-11-29T15:35:17.241085+00:00",
+    "updatedAt": "2026-11-30T19:14:32.054969+00:00",
     "videos": [
       {
         "id": "Z1zXR8PZB44",
@@ -107,7 +115,7 @@
   },
   "seren-vega": {
     "channel": "https://www.youtube.com/@serenvega",
-    "updatedAt": "2026-11-29T15:35:17.511282+00:00",
+    "updatedAt": "2026-11-30T19:14:32.332812+00:00",
     "videos": [
       {
         "id": "Yn794jjmSRI",
