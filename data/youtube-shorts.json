@@ -1,7 +1,7 @@
 {
   "aras-demir": {
     "channel": "https://www.youtube.com/@arasdemirrezonanslar",
-    "updatedAt": "2026-11-30T19:14:30.179396+00:00",
+    "updatedAt": "2026-12-02T02:33:12.565891+00:00",
     "videos": [
       {
         "id": "85hBZU2DkYg",
@@ -11,7 +11,7 @@
   },
   "aurelia-nox": {
     "channel": "https://www.youtube.com/@aurelianoxrezonanslar",
-    "updatedAt": "2026-11-30T19:14:30.424019+00:00",
+    "updatedAt": "2026-12-02T02:33:12.784304+00:00",
     "videos": [
       {
         "id": "sP63xRjmHig",
@@ -29,8 +29,12 @@
   },
   "clara-stone": {
     "channel": "https://www.youtube.com/@clarastonerezonanslar",
-    "updatedAt": "2026-11-29T15:35:15.816995+00:00",
+    "updatedAt": "2026-12-02T02:33:12.995474+00:00",
     "videos": [
+      {
+        "id": "nWN5lA_MeMw",
+        "title": "Clara Stone — Neon Fire | Rezonanslar TV"
+      },
       {
         "id": "YzEcWVyi9jY",
         "title": "Clara Stone – After The Applause 🎭🎶"
@@ -43,7 +47,7 @@
   },
   "hazan": {
     "channel": "https://www.youtube.com/@hazanrezonanslar",
-    "updatedAt": "2026-11-30T19:14:31.292506+00:00",
+    "updatedAt": "2026-12-02T02:33:13.639297+00:00",
     "videos": [
       {
         "id": "9mm_eOxAfmE",
@@ -73,8 +77,12 @@
   },
   "layla-rezonans": {
     "channel": "https://www.youtube.com/@laylarezonans",
-    "updatedAt": "2026-11-30T19:14:31.549320+00:00",
+    "updatedAt": "2026-12-02T02:33:13.866811+00:00",
     "videos": [
+      {
+        "id": "LQCtEtF2ZQQ",
+        "title": "Layla Rezonans — El-Âlâm El-Amîkah | Rezonanslar TV"
+      },
       {
         "id": "veSpvDbX4HY",
         "title": "Beshara (بشارة) — Layla Rezonans"
@@ -87,7 +95,7 @@
   },
   "lucian-cross": {
     "channel": "https://www.youtube.com/@luciancrossrezonanslar",
-    "updatedAt": "2026-11-30T19:14:31.812342+00:00",
+    "updatedAt": "2026-12-02T02:33:14.061348+00:00",
     "videos": [
       {
         "id": "sJY55OepAuA",
@@ -97,8 +105,16 @@
   },
   "mahir-koz": {
     "channel": "https://www.youtube.com/@mahirkozrezonanslar",
-    "updatedAt": "2026-11-30T19:14:32.054969+00:00",
+    "updatedAt": "2026-12-02T02:33:14.296424+00:00",
     "videos": [
+      {
+        "id": "gcLyGNHMHmQ",
+        "title": "Mahir Köz — Gün Doğar Yine | Rezonanslar TV"
+      },
+      {
+        "id": "S74HBUKQtL4",
+        "title": "Mahir Köz — Bir Dost Yeter | Rezonanslar TV"
+      },
       {
         "id": "Z1zXR8PZB44",
         "title": "Yel Değdi Yarama — Mahir Köz"
@@ -115,7 +131,7 @@
   },
   "seren-vega": {
     "channel": "https://www.youtube.com/@serenvega",
-    "updatedAt": "2026-11-30T19:14:32.332812+00:00",
+    "updatedAt": "2026-12-02T02:33:14.481826+00:00",
     "videos": [
       {
         "id": "Yn794jjmSRI",
