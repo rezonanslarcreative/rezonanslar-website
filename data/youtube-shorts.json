@@ -1,8 +1,16 @@
 {
   "aras-demir": {
     "channel": "https://www.youtube.com/@arasdemirrezonanslar",
-    "updatedAt": "2026-12-03T07:23:29.479344+00:00",
+    "updatedAt": "2026-12-04T14:52:17.406517+00:00",
     "videos": [
+      {
+        "id": "9yqnNwQvwWU",
+        "title": "Aras Demir – Bir Ömür"
+      },
+      {
+        "id": "ZC30UNsN5Kw",
+        "title": "Aras Demir — Sabahlar Olmasın | Rezonanslar TV"
+      },
       {
         "id": "85hBZU2DkYg",
         "title": "Yine Baştan — Aras Demir"
@@ -11,8 +19,16 @@
   },
   "aurelia-nox": {
     "channel": "https://www.youtube.com/@aurelianoxrezonanslar",
-    "updatedAt": "2026-12-03T07:23:29.722707+00:00",
+    "updatedAt": "2026-12-04T14:52:17.670820+00:00",
     "videos": [
+      {
+        "id": "X46S7xT-iNI",
+        "title": "Aurelia Nox — Les Ombres du Temps | Rezonanslar TV"
+      },
+      {
+        "id": "eXh0s_zOXaE",
+        "title": "Aurelia Nox — Le Prisonnier | Rezonanslar TV"
+      },
       {
         "id": "sP63xRjmHig",
         "title": "Aurelia Nox – Là où dort la lune"
@@ -29,8 +45,12 @@
   },
   "clara-stone": {
     "channel": "https://www.youtube.com/@clarastonerezonanslar",
-    "updatedAt": "2026-12-03T07:23:29.956997+00:00",
+    "updatedAt": "2026-12-04T14:52:17.902544+00:00",
     "videos": [
+      {
+        "id": "ahAV5RErx8U",
+        "title": "Clara Stone — Wild Frequency | Rezonanslar TV"
+      },
       {
         "id": "nWN5lA_MeMw",
         "title": "Clara Stone — Neon Fire | Rezonanslar TV"
@@ -47,8 +67,16 @@
   },
   "hazan": {
     "channel": "https://www.youtube.com/@hazanrezonanslar",
-    "updatedAt": "2026-12-03T07:23:30.540557+00:00",
+    "updatedAt": "2026-12-04T14:52:18.354324+00:00",
     "videos": [
+      {
+        "id": "XJ1W274Z3lo",
+        "title": "Hazan — Mühür | Shorts"
+      },
+      {
+        "id": "TgFvBqGbZIA",
+        "title": "Hazan — Can Özüm | Shorts"
+      },
       {
         "id": "9mm_eOxAfmE",
         "title": "Hazan – İçimdeki Telaş"
@@ -64,21 +92,17 @@
       {
         "id": "PTRfx0G1LhM",
         "title": "Hazan – Hazan Mevsiminde Aşklar 🍂🍁🎶"
-      },
-      {
-        "id": "48OsK8E_hsQ",
-        "title": "Hazan – Dünya Bir Yana 🍂🎶"
-      },
-      {
-        "id": "WCu1lWy5d9c",
-        "title": "Günahı Bana Sevabı Sana — Hazan"
       }
     ]
   },
   "layla-rezonans": {
     "channel": "https://www.youtube.com/@laylarezonans",
-    "updatedAt": "2026-12-03T07:23:30.786495+00:00",
+    "updatedAt": "2026-12-04T14:52:18.551747+00:00",
     "videos": [
+      {
+        "id": "cgB4MiO7Ml8",
+        "title": "Layla Rezonans — Al Muhur | Rezonanslar TV"
+      },
       {
         "id": "LQCtEtF2ZQQ",
         "title": "Layla Rezonans — El-Âlâm El-Amîkah | Rezonanslar TV"
@@ -95,7 +119,7 @@
   },
   "lucian-cross": {
     "channel": "https://www.youtube.com/@luciancrossrezonanslar",
-    "updatedAt": "2026-12-03T07:23:31.023326+00:00",
+    "updatedAt": "2026-12-04T14:52:18.786600+00:00",
     "videos": [
       {
         "id": "sJY55OepAuA",
@@ -105,8 +129,12 @@
   },
   "mahir-koz": {
     "channel": "https://www.youtube.com/@mahirkozrezonanslar",
-    "updatedAt": "2026-12-03T07:23:31.306758+00:00",
+    "updatedAt": "2026-12-04T14:52:19.016656+00:00",
     "videos": [
+      {
+        "id": "y7GGdv5UF40",
+        "title": "Mahir Köz — Yıkılmadım | Rezonanslar TV"
+      },
       {
         "id": "gcLyGNHMHmQ",
         "title": "Mahir Köz — Gün Doğar Yine | Rezonanslar TV"
@@ -131,11 +159,31 @@
   },
   "seren-vega": {
     "channel": "https://www.youtube.com/@serenvega",
-    "updatedAt": "2026-12-03T07:23:31.544194+00:00",
+    "updatedAt": "2026-12-04T14:52:19.305119+00:00",
     "videos": [
       {
         "id": "Yn794jjmSRI",
         "title": "Oyunu Bozdum - Seren Vega"
+      }
+    ]
+  },
+  "deniz-ekin": {
+    "channel": "https://www.youtube.com/@denizekinrezonanslar",
+    "updatedAt": "2026-12-04T14:52:18.109520+00:00",
+    "videos": [
+      {
+        "id": "IbEHpYIHCFI",
+        "title": "Deniz & Ekin — Akdeniz Esintisi | Rezonanslar TV"
+      }
+    ]
+  },
+  "vivian-hale": {
+    "channel": "https://www.youtube.com/@vivianhalerezonanslar",
+    "updatedAt": "2026-12-04T14:52:19.592460+00:00",
+    "videos": [
+      {
+        "id": "VlIx2jKSwi4",
+        "title": "Vivian Hale — My pride is greater than my love | Rezonanslar TV"
       }
     ]
   }
