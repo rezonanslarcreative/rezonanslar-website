@@ -1,7 +1,7 @@
 {
   "aras-demir": {
     "channel": "https://www.youtube.com/@arasdemirrezonanslar",
-    "updatedAt": "2026-12-04T14:52:17.406517+00:00",
+    "updatedAt": "2026-12-05T15:39:18.859968+00:00",
     "videos": [
       {
         "id": "9yqnNwQvwWU",
@@ -19,7 +19,7 @@
   },
   "aurelia-nox": {
     "channel": "https://www.youtube.com/@aurelianoxrezonanslar",
-    "updatedAt": "2026-12-04T14:52:17.670820+00:00",
+    "updatedAt": "2026-12-05T15:39:19.109763+00:00",
     "videos": [
       {
         "id": "X46S7xT-iNI",
@@ -45,8 +45,12 @@
   },
   "clara-stone": {
     "channel": "https://www.youtube.com/@clarastonerezonanslar",
-    "updatedAt": "2026-12-04T14:52:17.902544+00:00",
+    "updatedAt": "2026-12-05T15:39:19.376164+00:00",
     "videos": [
+      {
+        "id": "3URVSl2gUpI",
+        "title": "Clara Stone — No Permission | Shorts"
+      },
       {
         "id": "ahAV5RErx8U",
         "title": "Clara Stone — Wild Frequency | Rezonanslar TV"
@@ -67,7 +71,7 @@
   },
   "hazan": {
     "channel": "https://www.youtube.com/@hazanrezonanslar",
-    "updatedAt": "2026-12-04T14:52:18.354324+00:00",
+    "updatedAt": "2026-12-05T15:39:19.940424+00:00",
     "videos": [
       {
         "id": "XJ1W274Z3lo",
@@ -97,8 +101,12 @@
   },
   "layla-rezonans": {
     "channel": "https://www.youtube.com/@laylarezonans",
-    "updatedAt": "2026-12-04T14:52:18.551747+00:00",
+    "updatedAt": "2026-12-05T15:39:20.233581+00:00",
     "videos": [
+      {
+        "id": "zm-xdthuu4k",
+        "title": "Layla Rezonans — Ghaset Haki | Rezonanslar TV"
+      },
       {
         "id": "cgB4MiO7Ml8",
         "title": "Layla Rezonans — Al Muhur | Rezonanslar TV"
@@ -119,7 +127,7 @@
   },
   "lucian-cross": {
     "channel": "https://www.youtube.com/@luciancrossrezonanslar",
-    "updatedAt": "2026-12-04T14:52:18.786600+00:00",
+    "updatedAt": "2026-12-05T15:39:20.465405+00:00",
     "videos": [
       {
         "id": "sJY55OepAuA",
@@ -129,7 +137,7 @@
   },
   "mahir-koz": {
     "channel": "https://www.youtube.com/@mahirkozrezonanslar",
-    "updatedAt": "2026-12-04T14:52:19.016656+00:00",
+    "updatedAt": "2026-12-05T15:39:20.758531+00:00",
     "videos": [
       {
         "id": "y7GGdv5UF40",
@@ -159,7 +167,7 @@
   },
   "seren-vega": {
     "channel": "https://www.youtube.com/@serenvega",
-    "updatedAt": "2026-12-04T14:52:19.305119+00:00",
+    "updatedAt": "2026-12-05T15:39:21.063047+00:00",
     "videos": [
       {
         "id": "Yn794jjmSRI",
@@ -169,8 +177,12 @@
   },
   "deniz-ekin": {
     "channel": "https://www.youtube.com/@denizekinrezonanslar",
-    "updatedAt": "2026-12-04T14:52:18.109520+00:00",
+    "updatedAt": "2026-12-05T15:39:19.634951+00:00",
     "videos": [
+      {
+        "id": "DlAKl6Kk144",
+        "title": "Deniz & Ekin – Küs Kalma Bana"
+      },
       {
         "id": "IbEHpYIHCFI",
         "title": "Deniz & Ekin — Akdeniz Esintisi | Rezonanslar TV"
@@ -179,7 +191,7 @@
   },
   "vivian-hale": {
     "channel": "https://www.youtube.com/@vivianhalerezonanslar",
-    "updatedAt": "2026-12-04T14:52:19.592460+00:00",
+    "updatedAt": "2026-12-05T15:39:21.350036+00:00",
     "videos": [
       {
         "id": "VlIx2jKSwi4",
