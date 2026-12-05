@@ -112,7 +112,7 @@
     };
     function measure(reset=false){
       const start=track.children[0],second=track.children[required];
-      const newWidth=second.offsetLeft-start.offsetLeft;
+      const newWidth=second.getBoundingClientRect().left-start.getBoundingClientRect().left;
       if(newWidth>0){
         if(reset || !cycleWidth)position=newWidth;
         else position=position/cycleWidth*newWidth;
@@ -121,7 +121,7 @@
       }
     }
     function stepWidth(){
-      if(track.children.length>1)return track.children[1].offsetLeft-track.children[0].offsetLeft;
+      if(track.children.length>1)return track.children[1].getBoundingClientRect().left-track.children[0].getBoundingClientRect().left;
       return cardWidth+gap;
     }
     function navigate(sign){

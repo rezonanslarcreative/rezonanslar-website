@@ -71,6 +71,41 @@
       card.append(player, title, link); grid.append(card);
     }
     status.hidden = true;
+    const reduceMotion = matchMedia('(prefers-reduced-motion: reduce)');
+    const toggle = document.createElement('button');
+    toggle.type = 'button';
+    toggle.className = 'shorts-motion';
+    toggle.dataset.tr = 'Otomatik akış';
+    toggle.dataset.en = 'Auto scroll';
+    toggle.textContent = toggle.dataset[document.documentElement.lang === 'en' ? 'en' : 'tr'];
+    let auto = !reduceMotion.matches;
+    toggle.setAttribute('aria-pressed', String(auto));
+    grid.before(toggle);
+    toggle.addEventListener('click', () => {
+      auto = !auto;
+      toggle.setAttribute('aria-pressed', String(auto));
+    });
+    reduceMotion.addEventListener('change', event => {
+      auto = !event.matches;
+      toggle.setAttribute('aria-pressed', String(auto));
+    });
+    let last = 0;
+    let delta = 0;
+    function flow(now) {
+      const elapsed = last ? Math.min(now - last, 50) : 0;
+      last = now;
+      const end = grid.scrollWidth - grid.clientWidth;
+      toggle.hidden = end <= 1;
+      if (auto && !active && end > 1 && !grid.matches(':hover, :focus-within') && !document.hidden) {
+        delta += elapsed * .025;
+        if (delta >= 1) {
+          grid.scrollLeft = grid.scrollLeft >= end - 1 ? 0 : grid.scrollLeft + Math.floor(delta);
+          delta %= 1;
+        }
+      }
+      requestAnimationFrame(flow);
+    }
+    requestAnimationFrame(flow);
     const anchor = /^#short-([A-Za-z0-9_-]{11})$/.exec(location.hash);
     if (anchor) document.getElementById('short-' + anchor[1])?.scrollIntoView();
   }).catch(() => {
