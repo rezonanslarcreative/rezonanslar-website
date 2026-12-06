@@ -1,8 +1,12 @@
 {
   "aras-demir": {
     "channel": "https://www.youtube.com/@arasdemirrezonanslar",
-    "updatedAt": "2026-12-05T15:39:18.859968+00:00",
+    "updatedAt": "2026-12-06T15:40:52.057291+00:00",
     "videos": [
+      {
+        "id": "A7U033krwxY",
+        "title": "Aras Demir — Dokun Bana | Rezonanslar TV"
+      },
       {
         "id": "9yqnNwQvwWU",
         "title": "Aras Demir – Bir Ömür"
@@ -19,8 +23,12 @@
   },
   "aurelia-nox": {
     "channel": "https://www.youtube.com/@aurelianoxrezonanslar",
-    "updatedAt": "2026-12-05T15:39:19.109763+00:00",
+    "updatedAt": "2026-12-06T15:40:53.435909+00:00",
     "videos": [
+      {
+        "id": "XD_OkZYlPfc",
+        "title": "Aurelia Nox — Les Étoiles sans Nom | Rezonanslar TV"
+      },
       {
         "id": "X46S7xT-iNI",
         "title": "Aurelia Nox — Les Ombres du Temps | Rezonanslar TV"
@@ -45,7 +53,7 @@
   },
   "clara-stone": {
     "channel": "https://www.youtube.com/@clarastonerezonanslar",
-    "updatedAt": "2026-12-05T15:39:19.376164+00:00",
+    "updatedAt": "2026-12-06T15:40:53.627545+00:00",
     "videos": [
       {
         "id": "3URVSl2gUpI",
@@ -71,8 +79,12 @@
   },
   "hazan": {
     "channel": "https://www.youtube.com/@hazanrezonanslar",
-    "updatedAt": "2026-12-05T15:39:19.940424+00:00",
+    "updatedAt": "2026-12-06T15:40:54.037431+00:00",
     "videos": [
+      {
+        "id": "ZQgDDKbhVzM",
+        "title": "Hazan — Yalan Yıllar | Shorts"
+      },
       {
         "id": "XJ1W274Z3lo",
         "title": "Hazan — Mühür | Shorts"
@@ -92,16 +104,12 @@
       {
         "id": "WBQj5ErcQ5k",
         "title": "Hazan – Günahı Bana Sevabı Sana 🌙🎶"
-      },
-      {
-        "id": "PTRfx0G1LhM",
-        "title": "Hazan – Hazan Mevsiminde Aşklar 🍂🍁🎶"
       }
     ]
   },
   "layla-rezonans": {
     "channel": "https://www.youtube.com/@laylarezonans",
-    "updatedAt": "2026-12-05T15:39:20.233581+00:00",
+    "updatedAt": "2026-12-06T15:40:54.239266+00:00",
     "videos": [
       {
         "id": "zm-xdthuu4k",
@@ -127,8 +135,12 @@
   },
   "lucian-cross": {
     "channel": "https://www.youtube.com/@luciancrossrezonanslar",
-    "updatedAt": "2026-12-05T15:39:20.465405+00:00",
+    "updatedAt": "2026-12-06T15:40:54.441279+00:00",
     "videos": [
+      {
+        "id": "QbxTjlaproA",
+        "title": "Lucian Cross — In a Distance City | Rezonanslar TV"
+      },
       {
         "id": "sJY55OepAuA",
         "title": "Rise Again — Lucian Cross"
@@ -137,7 +149,7 @@
   },
   "mahir-koz": {
     "channel": "https://www.youtube.com/@mahirkozrezonanslar",
-    "updatedAt": "2026-12-05T15:39:20.758531+00:00",
+    "updatedAt": "2026-12-06T15:40:54.682771+00:00",
     "videos": [
       {
         "id": "y7GGdv5UF40",
@@ -167,8 +179,12 @@
   },
   "seren-vega": {
     "channel": "https://www.youtube.com/@serenvega",
-    "updatedAt": "2026-12-05T15:39:21.063047+00:00",
+    "updatedAt": "2026-12-06T15:40:54.944458+00:00",
     "videos": [
+      {
+        "id": "Gu5xjUbk-i4",
+        "title": "Seren Vega — Gururum Aşkımdan Büyük | Rezonanslar TV"
+      },
       {
         "id": "Yn794jjmSRI",
         "title": "Oyunu Bozdum - Seren Vega"
@@ -177,7 +193,7 @@
   },
   "deniz-ekin": {
     "channel": "https://www.youtube.com/@denizekinrezonanslar",
-    "updatedAt": "2026-12-05T15:39:19.634951+00:00",
+    "updatedAt": "2026-12-06T15:40:53.851324+00:00",
     "videos": [
       {
         "id": "DlAKl6Kk144",
@@ -191,8 +207,12 @@
   },
   "vivian-hale": {
     "channel": "https://www.youtube.com/@vivianhalerezonanslar",
-    "updatedAt": "2026-12-05T15:39:21.350036+00:00",
+    "updatedAt": "2026-12-06T15:40:55.110583+00:00",
     "videos": [
+      {
+        "id": "qwoZbnlaO1g",
+        "title": "Vivian Hale — I Still Smile When I Miss You | Rezonanslar TV"
+      },
       {
         "id": "VlIx2jKSwi4",
         "title": "Vivian Hale — My pride is greater than my love | Rezonanslar TV"
