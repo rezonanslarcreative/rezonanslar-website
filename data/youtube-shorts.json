@@ -1,8 +1,12 @@
 {
   "aras-demir": {
     "channel": "https://www.youtube.com/@arasdemirrezonanslar",
-    "updatedAt": "2026-12-06T15:40:52.057291+00:00",
+    "updatedAt": "2026-12-07T19:34:31.440015+00:00",
     "videos": [
+      {
+        "id": "6pBegCNIIOw",
+        "title": "Aras Demir — Aşık bu adam sana Necla | Shorts"
+      },
       {
         "id": "A7U033krwxY",
         "title": "Aras Demir — Dokun Bana | Rezonanslar TV"
@@ -23,8 +27,12 @@
   },
   "aurelia-nox": {
     "channel": "https://www.youtube.com/@aurelianoxrezonanslar",
-    "updatedAt": "2026-12-06T15:40:53.435909+00:00",
+    "updatedAt": "2026-12-07T19:34:31.759571+00:00",
     "videos": [
+      {
+        "id": "n4hnPCX_TI4",
+        "title": "Aurelia Nox — Le Jardin des Silences | Shorts"
+      },
       {
         "id": "XD_OkZYlPfc",
         "title": "Aurelia Nox — Les Étoiles sans Nom | Rezonanslar TV"
@@ -44,17 +52,21 @@
       {
         "id": "fuid1BBLyrY",
         "title": "Aurelia Nox – La Cathédrale des Âmes 🕯️🎶"
-      },
-      {
-        "id": "SIwifFHf2W0",
-        "title": "Aurelia Nox – La Mer des Souvenirs 🌊🎶"
       }
     ]
   },
   "clara-stone": {
     "channel": "https://www.youtube.com/@clarastonerezonanslar",
-    "updatedAt": "2026-12-06T15:40:53.627545+00:00",
+    "updatedAt": "2026-12-07T19:34:32.101154+00:00",
     "videos": [
+      {
+        "id": "HrJhTAi-UVI",
+        "title": "Clara Stone – Pulse Control"
+      },
+      {
+        "id": "RmHvRIqQfWg",
+        "title": "Clara Stone — Run The Room | Shorts"
+      },
       {
         "id": "3URVSl2gUpI",
         "title": "Clara Stone — No Permission | Shorts"
@@ -70,16 +82,12 @@
       {
         "id": "YzEcWVyi9jY",
         "title": "Clara Stone – After The Applause 🎭🎶"
-      },
-      {
-        "id": "wamhZwrsOmc",
-        "title": "Clara Stone – Move Like Trouble ⚡🎶"
       }
     ]
   },
   "hazan": {
     "channel": "https://www.youtube.com/@hazanrezonanslar",
-    "updatedAt": "2026-12-06T15:40:54.037431+00:00",
+    "updatedAt": "2026-12-07T19:34:32.783883+00:00",
     "videos": [
       {
         "id": "ZQgDDKbhVzM",
@@ -109,8 +117,16 @@
   },
   "layla-rezonans": {
     "channel": "https://www.youtube.com/@laylarezonans",
-    "updatedAt": "2026-12-06T15:40:54.239266+00:00",
+    "updatedAt": "2026-12-07T19:34:33.102817+00:00",
     "videos": [
+      {
+        "id": "a92pMy14y2M",
+        "title": "Layla Rezonans — Khallaytini Min Jadeed | Shorts"
+      },
+      {
+        "id": "gnlHCDlX4-M",
+        "title": "Layla Rezonans — Wham es sinin | Shorts"
+      },
       {
         "id": "zm-xdthuu4k",
         "title": "Layla Rezonans — Ghaset Haki | Rezonanslar TV"
@@ -126,16 +142,12 @@
       {
         "id": "veSpvDbX4HY",
         "title": "Beshara (بشارة) — Layla Rezonans"
-      },
-      {
-        "id": "I3aVnxUPgAc",
-        "title": "Layla Rezonans - Baila Baila Ya Layla (Official Audio)"
       }
     ]
   },
   "lucian-cross": {
     "channel": "https://www.youtube.com/@luciancrossrezonanslar",
-    "updatedAt": "2026-12-06T15:40:54.441279+00:00",
+    "updatedAt": "2026-12-07T19:34:33.415659+00:00",
     "videos": [
       {
         "id": "QbxTjlaproA",
@@ -149,8 +161,12 @@
   },
   "mahir-koz": {
     "channel": "https://www.youtube.com/@mahirkozrezonanslar",
-    "updatedAt": "2026-12-06T15:40:54.682771+00:00",
+    "updatedAt": "2026-12-07T19:34:33.720180+00:00",
     "videos": [
+      {
+        "id": "p-L2XcZs0kc",
+        "title": "Mahir Köz — Bir Parça Köz | Rezonanslar TV"
+      },
       {
         "id": "y7GGdv5UF40",
         "title": "Mahir Köz — Yıkılmadım | Rezonanslar TV"
@@ -170,16 +186,12 @@
       {
         "id": "flZluPMZE1s",
         "title": "Olur Sefil - Mahir Köz"
-      },
-      {
-        "id": "mz0EyeVj2Ps",
-        "title": "Mahir Köz - Bir Dost Yeter (Official Audio)"
       }
     ]
   },
   "seren-vega": {
     "channel": "https://www.youtube.com/@serenvega",
-    "updatedAt": "2026-12-06T15:40:54.944458+00:00",
+    "updatedAt": "2026-12-07T19:34:34.017772+00:00",
     "videos": [
       {
         "id": "Gu5xjUbk-i4",
@@ -193,8 +205,16 @@
   },
   "deniz-ekin": {
     "channel": "https://www.youtube.com/@denizekinrezonanslar",
-    "updatedAt": "2026-12-06T15:40:53.851324+00:00",
+    "updatedAt": "2026-12-07T19:34:32.449526+00:00",
     "videos": [
+      {
+        "id": "93RnxOVJCYo",
+        "title": "Deniz & Ekin — Aynı iskele | Shorts"
+      },
+      {
+        "id": "1bGU-xj4z9E",
+        "title": "Deniz & Ekin — Aşkın Dili | Rezonanslar TV"
+      },
       {
         "id": "DlAKl6Kk144",
         "title": "Deniz & Ekin – Küs Kalma Bana"
@@ -207,8 +227,12 @@
   },
   "vivian-hale": {
     "channel": "https://www.youtube.com/@vivianhalerezonanslar",
-    "updatedAt": "2026-12-06T15:40:55.110583+00:00",
+    "updatedAt": "2026-12-07T19:34:34.310344+00:00",
     "videos": [
+      {
+        "id": "LH287icgYHc",
+        "title": "Vivian Hale — Love Me In The Ordinary | Rezonanslar TV"
+      },
       {
         "id": "qwoZbnlaO1g",
         "title": "Vivian Hale — I Still Smile When I Miss You | Rezonanslar TV"
