@@ -1,8 +1,16 @@
 {
   "aras-demir": {
     "channel": "https://www.youtube.com/@arasdemirrezonanslar",
-    "updatedAt": "2026-12-08T18:28:42.834108+00:00",
+    "updatedAt": "2026-12-09T21:00:24.199187+00:00",
     "videos": [
+      {
+        "id": "iGwNvnU526E",
+        "title": "Aras Demir — İzin Ver | Shorts"
+      },
+      {
+        "id": "dOEGWflC2x4",
+        "title": "Aras Demir — Koşarım Sana | Shorts"
+      },
       {
         "id": "6pBegCNIIOw",
         "title": "Aras Demir — Aşık bu adam sana Necla | Shorts"
@@ -18,17 +26,21 @@
       {
         "id": "ZC30UNsN5Kw",
         "title": "Aras Demir — Sabahlar Olmasın | Rezonanslar TV"
-      },
-      {
-        "id": "85hBZU2DkYg",
-        "title": "Yine Baştan — Aras Demir"
       }
     ]
   },
   "aurelia-nox": {
     "channel": "https://www.youtube.com/@aurelianoxrezonanslar",
-    "updatedAt": "2026-12-08T18:28:43.089930+00:00",
+    "updatedAt": "2026-12-09T21:00:24.454691+00:00",
     "videos": [
+      {
+        "id": "Xg8zlfbT85o",
+        "title": "Aurelia Nox — Les Routes du Vent | Shorts"
+      },
+      {
+        "id": "OUDcm5nH7Kk",
+        "title": "Aurelia Nox — Les Ailes du Matin | Shorts"
+      },
       {
         "id": "n4hnPCX_TI4",
         "title": "Aurelia Nox — Le Jardin des Silences | Shorts"
@@ -44,20 +56,12 @@
       {
         "id": "eXh0s_zOXaE",
         "title": "Aurelia Nox — Le Prisonnier | Rezonanslar TV"
-      },
-      {
-        "id": "sP63xRjmHig",
-        "title": "Aurelia Nox – Là où dort la lune"
-      },
-      {
-        "id": "fuid1BBLyrY",
-        "title": "Aurelia Nox – La Cathédrale des Âmes 🕯️🎶"
       }
     ]
   },
   "clara-stone": {
     "channel": "https://www.youtube.com/@clarastonerezonanslar",
-    "updatedAt": "2026-12-08T18:28:43.453492+00:00",
+    "updatedAt": "2026-12-09T21:00:24.663804+00:00",
     "videos": [
       {
         "id": "HrJhTAi-UVI",
@@ -87,7 +91,7 @@
   },
   "hazan": {
     "channel": "https://www.youtube.com/@hazanrezonanslar",
-    "updatedAt": "2026-12-08T18:28:44.021948+00:00",
+    "updatedAt": "2026-12-09T21:00:25.156401+00:00",
     "videos": [
       {
         "id": "ZQgDDKbhVzM",
@@ -117,7 +121,7 @@
   },
   "layla-rezonans": {
     "channel": "https://www.youtube.com/@laylarezonans",
-    "updatedAt": "2026-12-08T18:28:44.296338+00:00",
+    "updatedAt": "2026-12-09T21:00:29.288794+00:00",
     "videos": [
       {
         "id": "a92pMy14y2M",
@@ -147,8 +151,16 @@
   },
   "lucian-cross": {
     "channel": "https://www.youtube.com/@luciancrossrezonanslar",
-    "updatedAt": "2026-12-08T18:28:44.511165+00:00",
+    "updatedAt": "2026-12-09T21:00:29.574814+00:00",
     "videos": [
+      {
+        "id": "zwBtm4TFZ8s",
+        "title": "Lucian Cross — Dangerous Tonight | Rezonanslar TV"
+      },
+      {
+        "id": "yxmpweq5QoE",
+        "title": "Lucian Cross — Shadows Know My Name | Rezonanslar TV"
+      },
       {
         "id": "QbxTjlaproA",
         "title": "Lucian Cross — In a Distance City | Rezonanslar TV"
@@ -161,7 +173,7 @@
   },
   "mahir-koz": {
     "channel": "https://www.youtube.com/@mahirkozrezonanslar",
-    "updatedAt": "2026-12-08T18:28:44.874559+00:00",
+    "updatedAt": "2026-12-09T21:00:29.929155+00:00",
     "videos": [
       {
         "id": "p-L2XcZs0kc",
@@ -191,8 +203,16 @@
   },
   "seren-vega": {
     "channel": "https://www.youtube.com/@serenvega",
-    "updatedAt": "2026-12-08T18:28:45.118162+00:00",
+    "updatedAt": "2026-12-09T21:00:30.160757+00:00",
     "videos": [
+      {
+        "id": "5NExkr6AMiE",
+        "title": "Seren Vega — Yüzüme Bak | Rezonanslar TV"
+      },
+      {
+        "id": "577C_Xs_Nr8",
+        "title": "Seren Vega — İçimde Bir Çığlık | Rezonanslar TV"
+      },
       {
         "id": "Gu5xjUbk-i4",
         "title": "Seren Vega — Gururum Aşkımdan Büyük | Rezonanslar TV"
@@ -205,7 +225,7 @@
   },
   "deniz-ekin": {
     "channel": "https://www.youtube.com/@denizekinrezonanslar",
-    "updatedAt": "2026-12-08T18:28:43.751554+00:00",
+    "updatedAt": "2026-12-09T21:00:24.924215+00:00",
     "videos": [
       {
         "id": "93RnxOVJCYo",
@@ -227,8 +247,16 @@
   },
   "vivian-hale": {
     "channel": "https://www.youtube.com/@vivianhalerezonanslar",
-    "updatedAt": "2026-12-08T18:28:45.450991+00:00",
+    "updatedAt": "2026-12-09T21:00:30.422215+00:00",
     "videos": [
+      {
+        "id": "dKKFmVEhgb0",
+        "title": "Vivian Hale — Sometimes It Was Your Eyes | Rezonanslar TV"
+      },
+      {
+        "id": "TopnXg17ioU",
+        "title": "Vivian Hale — My Longing Defeats Me | Rezonanslar TV"
+      },
       {
         "id": "LH287icgYHc",
         "title": "Vivian Hale — Love Me In The Ordinary | Rezonanslar TV"
