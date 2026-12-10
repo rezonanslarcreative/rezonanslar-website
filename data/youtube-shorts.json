@@ -1,7 +1,7 @@
 {
   "aras-demir": {
     "channel": "https://www.youtube.com/@arasdemirrezonanslar",
-    "updatedAt": "2026-12-09T21:00:24.199187+00:00",
+    "updatedAt": "2026-12-10T22:45:33.055263+00:00",
     "videos": [
       {
         "id": "iGwNvnU526E",
@@ -31,7 +31,7 @@
   },
   "aurelia-nox": {
     "channel": "https://www.youtube.com/@aurelianoxrezonanslar",
-    "updatedAt": "2026-12-09T21:00:24.454691+00:00",
+    "updatedAt": "2026-12-10T22:45:33.315407+00:00",
     "videos": [
       {
         "id": "Xg8zlfbT85o",
@@ -61,8 +61,16 @@
   },
   "clara-stone": {
     "channel": "https://www.youtube.com/@clarastonerezonanslar",
-    "updatedAt": "2026-12-09T21:00:24.663804+00:00",
+    "updatedAt": "2026-12-10T22:45:33.598817+00:00",
     "videos": [
+      {
+        "id": "7sKRuzTzb9c",
+        "title": "Clara Stone — The Sin is Mine, The Grace is Yours | Shorts"
+      },
+      {
+        "id": "VIziF95p-rU",
+        "title": "Clara Stone — Edge Of The Beat | Shorts"
+      },
       {
         "id": "HrJhTAi-UVI",
         "title": "Clara Stone – Pulse Control"
@@ -78,20 +86,12 @@
       {
         "id": "ahAV5RErx8U",
         "title": "Clara Stone — Wild Frequency | Rezonanslar TV"
-      },
-      {
-        "id": "nWN5lA_MeMw",
-        "title": "Clara Stone — Neon Fire | Rezonanslar TV"
-      },
-      {
-        "id": "YzEcWVyi9jY",
-        "title": "Clara Stone – After The Applause 🎭🎶"
       }
     ]
   },
   "hazan": {
     "channel": "https://www.youtube.com/@hazanrezonanslar",
-    "updatedAt": "2026-12-09T21:00:25.156401+00:00",
+    "updatedAt": "2026-12-10T22:45:34.142951+00:00",
     "videos": [
       {
         "id": "ZQgDDKbhVzM",
@@ -121,8 +121,12 @@
   },
   "layla-rezonans": {
     "channel": "https://www.youtube.com/@laylarezonans",
-    "updatedAt": "2026-12-09T21:00:29.288794+00:00",
+    "updatedAt": "2026-12-10T22:45:34.400758+00:00",
     "videos": [
+      {
+        "id": "a4tkXsL72Xc",
+        "title": "Layla Rezonans — Baila Baila Ya Layla | Shorts"
+      },
       {
         "id": "a92pMy14y2M",
         "title": "Layla Rezonans — Khallaytini Min Jadeed | Shorts"
@@ -142,16 +146,12 @@
       {
         "id": "LQCtEtF2ZQQ",
         "title": "Layla Rezonans — El-Âlâm El-Amîkah | Rezonanslar TV"
-      },
-      {
-        "id": "veSpvDbX4HY",
-        "title": "Beshara (بشارة) — Layla Rezonans"
       }
     ]
   },
   "lucian-cross": {
     "channel": "https://www.youtube.com/@luciancrossrezonanslar",
-    "updatedAt": "2026-12-09T21:00:29.574814+00:00",
+    "updatedAt": "2026-12-10T22:45:34.628781+00:00",
     "videos": [
       {
         "id": "zwBtm4TFZ8s",
@@ -173,8 +173,16 @@
   },
   "mahir-koz": {
     "channel": "https://www.youtube.com/@mahirkozrezonanslar",
-    "updatedAt": "2026-12-09T21:00:29.929155+00:00",
+    "updatedAt": "2026-12-10T22:45:34.874871+00:00",
     "videos": [
+      {
+        "id": "SSYg71GV4lQ",
+        "title": "Mahir Köz — Alnımın Teri | Rezonanslar TV"
+      },
+      {
+        "id": "Ul2OOGXMtEM",
+        "title": "Mahir Köz — Babamın Ceketi | Rezonanslar TV"
+      },
       {
         "id": "p-L2XcZs0kc",
         "title": "Mahir Köz — Bir Parça Köz | Rezonanslar TV"
@@ -190,20 +198,12 @@
       {
         "id": "S74HBUKQtL4",
         "title": "Mahir Köz — Bir Dost Yeter | Rezonanslar TV"
-      },
-      {
-        "id": "Z1zXR8PZB44",
-        "title": "Yel Değdi Yarama — Mahir Köz"
-      },
-      {
-        "id": "flZluPMZE1s",
-        "title": "Olur Sefil - Mahir Köz"
       }
     ]
   },
   "seren-vega": {
     "channel": "https://www.youtube.com/@serenvega",
-    "updatedAt": "2026-12-09T21:00:30.160757+00:00",
+    "updatedAt": "2026-12-10T22:45:35.112326+00:00",
     "videos": [
       {
         "id": "5NExkr6AMiE",
@@ -225,8 +225,16 @@
   },
   "deniz-ekin": {
     "channel": "https://www.youtube.com/@denizekinrezonanslar",
-    "updatedAt": "2026-12-09T21:00:24.924215+00:00",
+    "updatedAt": "2026-12-10T22:45:33.872745+00:00",
     "videos": [
+      {
+        "id": "uiMogID7pew",
+        "title": "Deniz & Ekin — Deniz Kokulu Evimiz | Shorts"
+      },
+      {
+        "id": "csgevgDVv2s",
+        "title": "Deniz & Ekin — Seninle Kaybolmak | Shorts"
+      },
       {
         "id": "93RnxOVJCYo",
         "title": "Deniz & Ekin — Aynı iskele | Shorts"
@@ -247,7 +255,7 @@
   },
   "vivian-hale": {
     "channel": "https://www.youtube.com/@vivianhalerezonanslar",
-    "updatedAt": "2026-12-09T21:00:30.422215+00:00",
+    "updatedAt": "2026-12-10T22:45:35.417713+00:00",
     "videos": [
       {
         "id": "dKKFmVEhgb0",
