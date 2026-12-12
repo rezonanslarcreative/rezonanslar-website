@@ -1,8 +1,16 @@
 {
   "aras-demir": {
     "channel": "https://www.youtube.com/@arasdemirrezonanslar",
-    "updatedAt": "2026-12-11T23:31:56.724916+00:00",
+    "updatedAt": "2026-12-12T22:12:52.118065+00:00",
     "videos": [
+      {
+        "id": "g_o4RJ0PeZE",
+        "title": "Aras Demir — Beni Böyle Sev | Shorts"
+      },
+      {
+        "id": "YdRkjByOs4k",
+        "title": "Aras Demir — Hadi inkar et | Shorts"
+      },
       {
         "id": "iGwNvnU526E",
         "title": "Aras Demir — İzin Ver | Shorts"
@@ -18,20 +26,12 @@
       {
         "id": "A7U033krwxY",
         "title": "Aras Demir — Dokun Bana | Rezonanslar TV"
-      },
-      {
-        "id": "9yqnNwQvwWU",
-        "title": "Aras Demir – Bir Ömür"
-      },
-      {
-        "id": "ZC30UNsN5Kw",
-        "title": "Aras Demir — Sabahlar Olmasın | Rezonanslar TV"
       }
     ]
   },
   "aurelia-nox": {
     "channel": "https://www.youtube.com/@aurelianoxrezonanslar",
-    "updatedAt": "2026-12-11T23:31:56.957228+00:00",
+    "updatedAt": "2026-12-12T22:12:52.407256+00:00",
     "videos": [
       {
         "id": "Xg8zlfbT85o",
@@ -61,7 +61,7 @@
   },
   "clara-stone": {
     "channel": "https://www.youtube.com/@clarastonerezonanslar",
-    "updatedAt": "2026-12-11T23:31:57.188421+00:00",
+    "updatedAt": "2026-12-12T22:12:52.716597+00:00",
     "videos": [
       {
         "id": "7sKRuzTzb9c",
@@ -91,7 +91,7 @@
   },
   "hazan": {
     "channel": "https://www.youtube.com/@hazanrezonanslar",
-    "updatedAt": "2026-12-10T22:45:34.142951+00:00",
+    "updatedAt": "2026-12-12T22:12:53.282088+00:00",
     "videos": [
       {
         "id": "ZQgDDKbhVzM",
@@ -121,7 +121,7 @@
   },
   "layla-rezonans": {
     "channel": "https://www.youtube.com/@laylarezonans",
-    "updatedAt": "2026-12-11T23:31:57.862352+00:00",
+    "updatedAt": "2026-12-12T22:12:53.564755+00:00",
     "videos": [
       {
         "id": "a4tkXsL72Xc",
@@ -151,8 +151,16 @@
   },
   "lucian-cross": {
     "channel": "https://www.youtube.com/@luciancrossrezonanslar",
-    "updatedAt": "2026-12-11T23:31:58.075840+00:00",
+    "updatedAt": "2026-12-12T22:12:53.837641+00:00",
     "videos": [
+      {
+        "id": "C-DeSGBwIEc",
+        "title": "Lucian Cross — Stay Until The Morning | Rezonanslar TV"
+      },
+      {
+        "id": "3RtLbtIZ7-I",
+        "title": "Lucian Cross — We Are Still Alive | Rezonanslar TV"
+      },
       {
         "id": "zwBtm4TFZ8s",
         "title": "Lucian Cross — Dangerous Tonight | Rezonanslar TV"
@@ -173,7 +181,7 @@
   },
   "mahir-koz": {
     "channel": "https://www.youtube.com/@mahirkozrezonanslar",
-    "updatedAt": "2026-12-11T23:31:58.330007+00:00",
+    "updatedAt": "2026-12-12T22:12:54.120587+00:00",
     "videos": [
       {
         "id": "SSYg71GV4lQ",
@@ -203,8 +211,16 @@
   },
   "seren-vega": {
     "channel": "https://www.youtube.com/@serenvega",
-    "updatedAt": "2026-12-11T23:31:58.540813+00:00",
+    "updatedAt": "2026-12-12T22:12:54.415028+00:00",
     "videos": [
+      {
+        "id": "XFpC79NXR8w",
+        "title": "Seren Vega — Gökyüzü Kırılırken | Rezonanslar TV"
+      },
+      {
+        "id": "1nkz0tvz1Oo",
+        "title": "Seren Vega — Merhaba Dediğin An | Rezonanslar TV"
+      },
       {
         "id": "5NExkr6AMiE",
         "title": "Seren Vega — Yüzüme Bak | Rezonanslar TV"
@@ -225,7 +241,7 @@
   },
   "deniz-ekin": {
     "channel": "https://www.youtube.com/@denizekinrezonanslar",
-    "updatedAt": "2026-12-11T23:31:57.425462+00:00",
+    "updatedAt": "2026-12-12T22:12:52.987148+00:00",
     "videos": [
       {
         "id": "uiMogID7pew",
@@ -255,8 +271,16 @@
   },
   "vivian-hale": {
     "channel": "https://www.youtube.com/@vivianhalerezonanslar",
-    "updatedAt": "2026-12-11T23:31:58.764993+00:00",
+    "updatedAt": "2026-12-12T22:12:54.710357+00:00",
     "videos": [
+      {
+        "id": "mz1BF75BTAs",
+        "title": "Vivian Hale — You Look Happy Now | Rezonanslar TV"
+      },
+      {
+        "id": "n6ayRZ2gZO4",
+        "title": "Vivian Hale — We Were Almost Forever | Rezonanslar TV"
+      },
       {
         "id": "dKKFmVEhgb0",
         "title": "Vivian Hale — Sometimes It Was Your Eyes | Rezonanslar TV"
@@ -272,10 +296,6 @@
       {
         "id": "qwoZbnlaO1g",
         "title": "Vivian Hale — I Still Smile When I Miss You | Rezonanslar TV"
-      },
-      {
-        "id": "VlIx2jKSwi4",
-        "title": "Vivian Hale — My pride is greater than my love | Rezonanslar TV"
       }
     ]
   }
