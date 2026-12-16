@@ -1,7 +1,7 @@
 {
   "aras-demir": {
     "channel": "https://www.youtube.com/@arasdemirrezonanslar",
-    "updatedAt": "2026-12-15T01:46:14.840917+00:00",
+    "updatedAt": "2026-12-16T02:20:43.699202+00:00",
     "videos": [
       {
         "id": "g_o4RJ0PeZE",
@@ -31,7 +31,7 @@
   },
   "aurelia-nox": {
     "channel": "https://www.youtube.com/@aurelianoxrezonanslar",
-    "updatedAt": "2026-12-15T01:46:15.099218+00:00",
+    "updatedAt": "2026-12-16T02:20:43.987126+00:00",
     "videos": [
       {
         "id": "Xg8zlfbT85o",
@@ -61,7 +61,7 @@
   },
   "clara-stone": {
     "channel": "https://www.youtube.com/@clarastonerezonanslar",
-    "updatedAt": "2026-12-15T01:46:15.358864+00:00",
+    "updatedAt": "2026-12-16T02:20:44.331749+00:00",
     "videos": [
       {
         "id": "7sKRuzTzb9c",
@@ -91,7 +91,7 @@
   },
   "hazan": {
     "channel": "https://www.youtube.com/@hazanrezonanslar",
-    "updatedAt": "2026-12-15T01:46:15.772098+00:00",
+    "updatedAt": "2026-12-16T02:20:44.890603+00:00",
     "videos": [
       {
         "id": "ZQgDDKbhVzM",
@@ -121,7 +121,7 @@
   },
   "layla-rezonans": {
     "channel": "https://www.youtube.com/@laylarezonans",
-    "updatedAt": "2026-12-15T01:46:16.073539+00:00",
+    "updatedAt": "2026-12-16T02:20:45.174099+00:00",
     "videos": [
       {
         "id": "a4tkXsL72Xc",
@@ -151,7 +151,7 @@
   },
   "lucian-cross": {
     "channel": "https://www.youtube.com/@luciancrossrezonanslar",
-    "updatedAt": "2026-12-15T01:46:16.289132+00:00",
+    "updatedAt": "2026-12-16T02:20:45.442611+00:00",
     "videos": [
       {
         "id": "C-DeSGBwIEc",
@@ -181,7 +181,7 @@
   },
   "mahir-koz": {
     "channel": "https://www.youtube.com/@mahirkozrezonanslar",
-    "updatedAt": "2026-12-15T01:46:16.508452+00:00",
+    "updatedAt": "2026-12-16T02:20:45.694967+00:00",
     "videos": [
       {
         "id": "SSYg71GV4lQ",
@@ -211,7 +211,7 @@
   },
   "seren-vega": {
     "channel": "https://www.youtube.com/@serenvega",
-    "updatedAt": "2026-12-15T01:46:16.715190+00:00",
+    "updatedAt": "2026-12-16T02:20:45.968843+00:00",
     "videos": [
       {
         "id": "XFpC79NXR8w",
@@ -241,7 +241,7 @@
   },
   "deniz-ekin": {
     "channel": "https://www.youtube.com/@denizekinrezonanslar",
-    "updatedAt": "2026-12-15T01:46:15.562247+00:00",
+    "updatedAt": "2026-12-16T02:20:44.614923+00:00",
     "videos": [
       {
         "id": "sUOm0JT5BuU",
@@ -271,8 +271,12 @@
   },
   "vivian-hale": {
     "channel": "https://www.youtube.com/@vivianhalerezonanslar",
-    "updatedAt": "2026-12-15T01:46:17.006886+00:00",
+    "updatedAt": "2026-12-16T02:20:46.267796+00:00",
     "videos": [
+      {
+        "id": "K6DdXO_LlsU",
+        "title": "Vivian Hale — I Feel Alive Again | Rezonanslar TV"
+      },
       {
         "id": "mz1BF75BTAs",
         "title": "Vivian Hale — You Look Happy Now | Rezonanslar TV"
@@ -292,10 +296,6 @@
       {
         "id": "LH287icgYHc",
         "title": "Vivian Hale — Love Me In The Ordinary | Rezonanslar TV"
-      },
-      {
-        "id": "qwoZbnlaO1g",
-        "title": "Vivian Hale — I Still Smile When I Miss You | Rezonanslar TV"
       }
     ]
   }
