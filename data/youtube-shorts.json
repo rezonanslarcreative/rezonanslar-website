@@ -1,7 +1,7 @@
 {
   "aras-demir": {
     "channel": "https://www.youtube.com/@arasdemirrezonanslar",
-    "updatedAt": "2026-12-24T13:54:37.958429+00:00",
+    "updatedAt": "2026-12-25T13:48:22.946157+00:00",
     "videos": [
       {
         "id": "g_o4RJ0PeZE",
@@ -31,7 +31,7 @@
   },
   "aurelia-nox": {
     "channel": "https://www.youtube.com/@aurelianoxrezonanslar",
-    "updatedAt": "2026-12-24T13:54:38.170440+00:00",
+    "updatedAt": "2026-12-25T13:48:23.173110+00:00",
     "videos": [
       {
         "id": "Xg8zlfbT85o",
@@ -61,7 +61,7 @@
   },
   "clara-stone": {
     "channel": "https://www.youtube.com/@clarastonerezonanslar",
-    "updatedAt": "2026-12-24T13:54:38.393591+00:00",
+    "updatedAt": "2026-12-25T13:48:23.387763+00:00",
     "videos": [
       {
         "id": "7sKRuzTzb9c",
@@ -91,7 +91,7 @@
   },
   "hazan": {
     "channel": "https://www.youtube.com/@hazanrezonanslar",
-    "updatedAt": "2026-12-24T13:54:38.865240+00:00",
+    "updatedAt": "2026-12-25T13:48:23.939316+00:00",
     "videos": [
       {
         "id": "ZQgDDKbhVzM",
@@ -121,7 +121,7 @@
   },
   "layla-rezonans": {
     "channel": "https://www.youtube.com/@laylarezonans",
-    "updatedAt": "2026-12-24T13:54:39.099402+00:00",
+    "updatedAt": "2026-12-25T13:48:24.150461+00:00",
     "videos": [
       {
         "id": "a4tkXsL72Xc",
@@ -151,7 +151,7 @@
   },
   "lucian-cross": {
     "channel": "https://www.youtube.com/@luciancrossrezonanslar",
-    "updatedAt": "2026-12-24T13:54:39.321830+00:00",
+    "updatedAt": "2026-12-25T13:48:24.381664+00:00",
     "videos": [
       {
         "id": "C-DeSGBwIEc",
@@ -181,7 +181,7 @@
   },
   "mahir-koz": {
     "channel": "https://www.youtube.com/@mahirkozrezonanslar",
-    "updatedAt": "2026-12-24T13:54:39.545254+00:00",
+    "updatedAt": "2026-12-25T13:48:24.605078+00:00",
     "videos": [
       {
         "id": "SSYg71GV4lQ",
@@ -211,7 +211,7 @@
   },
   "seren-vega": {
     "channel": "https://www.youtube.com/@serenvega",
-    "updatedAt": "2026-12-24T13:54:39.823918+00:00",
+    "updatedAt": "2026-12-25T13:48:24.822996+00:00",
     "videos": [
       {
         "id": "5SIRM1has0Y",
@@ -241,7 +241,7 @@
   },
   "deniz-ekin": {
     "channel": "https://www.youtube.com/@denizekinrezonanslar",
-    "updatedAt": "2026-12-23T13:50:09.226133+00:00",
+    "updatedAt": "2026-12-25T13:48:23.609716+00:00",
     "videos": [
       {
         "id": "eqEvCFK60sg",
@@ -271,8 +271,12 @@
   },
   "vivian-hale": {
     "channel": "https://www.youtube.com/@vivianhalerezonanslar",
-    "updatedAt": "2026-12-24T13:54:40.054184+00:00",
+    "updatedAt": "2026-12-25T13:48:25.051840+00:00",
     "videos": [
+      {
+        "id": "MQFarpic7gM",
+        "title": "Vivian Hale – The Woman I Became"
+      },
       {
         "id": "K6DdXO_LlsU",
         "title": "Vivian Hale — I Feel Alive Again | Rezonanslar TV"
@@ -292,10 +296,6 @@
       {
         "id": "TopnXg17ioU",
         "title": "Vivian Hale — My Longing Defeats Me | Rezonanslar TV"
-      },
-      {
-        "id": "LH287icgYHc",
-        "title": "Vivian Hale — Love Me In The Ordinary | Rezonanslar TV"
       }
     ]
   }
