@@ -1,7 +1,7 @@
 {
   "aras-demir": {
     "channel": "https://www.youtube.com/@arasdemirrezonanslar",
-    "updatedAt": "2026-12-25T13:48:22.946157+00:00",
+    "updatedAt": "2026-12-26T13:04:57.911631+00:00",
     "videos": [
       {
         "id": "g_o4RJ0PeZE",
@@ -31,7 +31,7 @@
   },
   "aurelia-nox": {
     "channel": "https://www.youtube.com/@aurelianoxrezonanslar",
-    "updatedAt": "2026-12-25T13:48:23.173110+00:00",
+    "updatedAt": "2026-12-26T13:04:58.117371+00:00",
     "videos": [
       {
         "id": "Xg8zlfbT85o",
@@ -61,7 +61,7 @@
   },
   "clara-stone": {
     "channel": "https://www.youtube.com/@clarastonerezonanslar",
-    "updatedAt": "2026-12-25T13:48:23.387763+00:00",
+    "updatedAt": "2026-12-26T13:04:58.330816+00:00",
     "videos": [
       {
         "id": "7sKRuzTzb9c",
@@ -91,7 +91,7 @@
   },
   "hazan": {
     "channel": "https://www.youtube.com/@hazanrezonanslar",
-    "updatedAt": "2026-12-25T13:48:23.939316+00:00",
+    "updatedAt": "2026-12-26T13:04:58.728557+00:00",
     "videos": [
       {
         "id": "ZQgDDKbhVzM",
@@ -121,7 +121,7 @@
   },
   "layla-rezonans": {
     "channel": "https://www.youtube.com/@laylarezonans",
-    "updatedAt": "2026-12-25T13:48:24.150461+00:00",
+    "updatedAt": "2026-12-26T13:04:58.944176+00:00",
     "videos": [
       {
         "id": "a4tkXsL72Xc",
@@ -151,8 +151,12 @@
   },
   "lucian-cross": {
     "channel": "https://www.youtube.com/@luciancrossrezonanslar",
-    "updatedAt": "2026-12-25T13:48:24.381664+00:00",
+    "updatedAt": "2026-12-26T13:04:59.142283+00:00",
     "videos": [
+      {
+        "id": "xUUmpIZhCds",
+        "title": "Lucian Cross – The Last Kingdom"
+      },
       {
         "id": "C-DeSGBwIEc",
         "title": "Lucian Cross — Stay Until The Morning | Rezonanslar TV"
@@ -172,16 +176,12 @@
       {
         "id": "QbxTjlaproA",
         "title": "Lucian Cross — In a Distance City | Rezonanslar TV"
-      },
-      {
-        "id": "sJY55OepAuA",
-        "title": "Rise Again — Lucian Cross"
       }
     ]
   },
   "mahir-koz": {
     "channel": "https://www.youtube.com/@mahirkozrezonanslar",
-    "updatedAt": "2026-12-25T13:48:24.605078+00:00",
+    "updatedAt": "2026-12-26T13:04:59.386306+00:00",
     "videos": [
       {
         "id": "SSYg71GV4lQ",
@@ -211,7 +211,7 @@
   },
   "seren-vega": {
     "channel": "https://www.youtube.com/@serenvega",
-    "updatedAt": "2026-12-25T13:48:24.822996+00:00",
+    "updatedAt": "2026-12-26T13:04:59.607088+00:00",
     "videos": [
       {
         "id": "5SIRM1has0Y",
@@ -241,7 +241,7 @@
   },
   "deniz-ekin": {
     "channel": "https://www.youtube.com/@denizekinrezonanslar",
-    "updatedAt": "2026-12-25T13:48:23.609716+00:00",
+    "updatedAt": "2026-12-26T13:04:58.519115+00:00",
     "videos": [
       {
         "id": "eqEvCFK60sg",
@@ -271,7 +271,7 @@
   },
   "vivian-hale": {
     "channel": "https://www.youtube.com/@vivianhalerezonanslar",
-    "updatedAt": "2026-12-25T13:48:25.051840+00:00",
+    "updatedAt": "2026-12-26T13:04:59.798279+00:00",
     "videos": [
       {
         "id": "MQFarpic7gM",
